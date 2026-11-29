@@ -8,7 +8,7 @@ image:
   repository: naveendocker21/go-web-app
   pullPolicy: IfNotPresent
   # Overrides the image tag whose default is the chart appVersion.
-  tag: "46238032043"
+  tag: "46240894980"
 
 ingress:
   enabled: false
